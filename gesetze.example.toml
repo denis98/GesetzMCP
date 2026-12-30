@@ -1,0 +1,8 @@
+# Nach gesetze.toml kopieren, dann: gesetz-mcp import
+# Abkürzung wie in der Adresse https://www.gesetze-im-internet.de/<abkürzung>/, XML-/ZIP-Datei oder Ordner.
+# Relative Pfade gelten ab dieser Datei.
+quellen = [
+    "bgb",
+    "burlg",
+    # "xml/",
+]

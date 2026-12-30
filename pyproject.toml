@@ -1,0 +1,17 @@
+[project]
+name = "gesetz-mcp"
+version = "0.1.0"
+description = "MCP-Server für deutsche Gesetze von gesetze-im-internet.de"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["mcp>=1.23,<2", "pydantic>=2.11,<3"]
+
+[project.scripts]
+gesetz-mcp = "app.main:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app", "app.lawmerger"]
